@@ -1,0 +1,37 @@
+.admin-page {
+    padding: 20px;
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+.admin-table th, .admin-table td {
+    border: 1px solid var(--border-color);
+    padding: 12px;
+    text-align: left;
+    vertical-align: middle;
+}
+.admin-table th {
+    background-color: var(--card-bg-color);
+}
+.admin-table td button:first-child {
+    margin-right: 10px;
+}
+
+.status-select {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid var(--border-color);
+    min-width: 150px;
+    background-color: var(--card-bg-color);
+    color: var(--text-color);
+}
+
+.delete-btn {
+    background-color: var(--destructive-color);
+}
+.delete-btn:hover {
+    background-color: var(--destructive-hover-color);
+}

@@ -1,0 +1,38 @@
+.category-management-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 20px;
+}
+.category-block {
+    padding: 20px;
+    background-color: var(--card-bg-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+.category-block h2 {
+    margin-top: 0;
+}
+.add-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.add-form input {
+    flex-grow: 1;
+    padding: 8px;
+}
+.category-list {
+    list-style: none;
+    padding: 0;
+}
+.category-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid var(--border-color);
+}
+.category-list li:last-child {
+    border-bottom: none;
+}

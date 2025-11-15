@@ -1,0 +1,75 @@
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+.admin-table th, .admin-table td {
+    border: 1px solid var(--border-color);
+    padding: 12px;
+    text-align: left;
+}
+.admin-table th {
+    background-color: var(--card-bg-color);
+}
+.discount-select {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid var(--border-color);
+    min-width: 200px;
+}
+.form-container {
+    background-color: var(--card-bg-color);
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    border: 1px solid var(--border-color);
+}
+.discount-form {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.discount-form input, .discount-form select {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid var(--border-color);
+}
+.discount-form input[name="code"] {
+    flex-grow: 1;
+}
+.discount-form input[name="discount_value"] {
+    width: 100px;
+}
+.discount-form select {
+    width: 80px;
+}
+
+.table-container {
+    margin-top: 20px;
+}
+
+.discounts-list-container {
+    background-color: var(--card-bg-color);
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    border: 1px solid var(--border-color);
+}
+.discounts-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+.discounts-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid var(--border-color);
+}
+.discounts-list li:last-child {
+    border-bottom: none;
+}
+.discount-info {
+    font-size: 1.1rem;
+}

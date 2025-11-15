@@ -1,0 +1,110 @@
+.product-card {
+    position: relative;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 16px;
+    background-color: var(--card-bg-color);
+    box-shadow: 0 2px 5px var(--shadow-color);
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px var(--shadow-color);
+}
+
+.product-card img {
+    max-width: 100%;
+    height: 200px;
+    object-fit: contain;
+    border-radius: 4px;
+    margin-bottom: 12px;
+}
+
+.product-card h3 {
+    font-size: 1.1rem;
+    min-height: 50px;
+    margin-bottom: 10px;
+    flex-grow: 1;
+}
+
+.product-description {
+    font-size: 0.9rem;
+    color: var(--text-color);
+    opacity: 0.8;
+    margin: 0 0 10px 0;
+    flex-grow: 1;
+}
+
+.price-container, .price-single {
+    margin: 10px 0;
+}
+
+.original-price {
+    text-decoration: line-through;
+    color: #888; /* Серый цвет для старой цены */
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.discounted-price-wrapper {
+    display: flex;
+    align-items: baseline; 
+    gap: 8px; 
+}
+
+.discounted-price {
+    font-weight: bold;
+    color: var(--destructive-color); 
+    font-size: 1.2rem;
+    margin: 0;
+}
+
+.discount-percentage {
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: var(--destructive-color);
+}
+
+.price-single {
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin: 0;
+}
+
+.product-stock {
+    font-size: 0.9rem;
+    margin: 10px 0;
+    color: #555;
+}
+
+.theme-dark .product-stock {
+    color: #aaa;
+}
+
+.product-card button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.2s;
+    width: 100%;
+}
+
+.product-card button:hover {
+    background-color: var(--primary-hover-color);
+}
+
+.product-card button:disabled {
+    background-color: #888;
+    cursor: not-allowed;
+}
+
+.product-card.out-of-stock {
+    opacity: 0.6;
+}

@@ -1,0 +1,10 @@
+.catalog-container {
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+    align-items: flex-start;
+}
+
+.product-area {
+    flex-grow: 1;
+}

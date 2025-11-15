@@ -1,0 +1,95 @@
+.admin-page {
+    padding: 20px;
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.controls-container {
+    display: flex;
+    gap: 15px;
+}
+
+.search-input {
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: 1px solid var(--border-color);
+    width: 250px;
+}
+
+.add-btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+.admin-table th, .admin-table td {
+    border: 1px solid var(--border-color);
+    padding: 12px;
+    text-align: left;
+    vertical-align: middle; 
+}
+.admin-table th {
+    background-color: var(--card-bg-color);
+}
+
+.admin-table td button:first-child {
+    margin-right: 10px;
+}
+.delete-btn {
+    background-color: var(--destructive-color);
+}
+.delete-btn:hover {
+    background-color: var(--destructive-hover-color);
+}
+
+.form-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+.product-form {
+    background-color: var(--bg-color);
+    padding: 30px;
+    border-radius: 8px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border: 1px solid var(--border-color);
+}
+.product-form input, 
+.product-form textarea, 
+.product-form select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid var(--border-color);
+    box-sizing: border-box;
+}
+.product-form textarea {
+    min-height: 80px;
+    resize: vertical; 
+}
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
